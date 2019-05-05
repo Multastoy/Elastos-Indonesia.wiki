@@ -1,1 +1,9 @@
 ![](https://camo.githubusercontent.com/9743e1ba5385024d7f4ca728c1ef9f376be2a122/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a70673831633157784e5f6d347237734d5441726e32512e706e67)
+
+**Apa itu Elastos?**
+
+Elastos adalah internet masa depan yang aman dan dapat dihandalkan. Dibangun memanfaatkan blockchain, terobosan teknologi ini menyediakan untuk pertama kalinya environment yang aman dalam web, dimana aplikasi terdesentralisasi terpisah dari internet sekaligus mampu beroperasi dalam skalabilitas penuh untuk jutaan penggunanya. Elastos menciptakan ekonomi digital melalui pemilikan dan pertukaran data dan asset digital anda.
+
+Elastos is not a blockchain project but rather a network operating system project powered by blockchain technology so in that sense, Elastos is not directly competing with any other blockchain projects. It can work together with them to form this new ecosystem where the decentralized applications run directly on the device instead of running on the blockchain along with decentralized peer to peer network to transfer assets in a completey closed sandboxed environment, thereby solving the three pillar issues that are prevelant in the internet of today - security, scalibility and decentralization.
+
+Elastos uses internet as the base-layer infrastructure rather than an application where decentralized applications are forced to never directly connect to the internet and only interact with Elastos runtime(which in turn acts as a middle layer, then connecting to the internet). Within the elastos ecosystem, everything from devices to virtual machines to users to DApps have a DID(Decentralized ID) issued by the blockchain and everytime the application requests any sort of internet access, the ID has to first be verified using the blockchain which in turn eliminates many of the man-in-the-middle attacks, virus attacks, etc
